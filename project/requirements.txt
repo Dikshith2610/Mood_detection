@@ -1,0 +1,7 @@
+
+tensorflow
+pandas
+numpy
+scikit-learn
+google-genai
+python-dotenv
